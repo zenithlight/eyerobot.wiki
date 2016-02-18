@@ -1,0 +1,1 @@
+Capacitative sensor assembly
