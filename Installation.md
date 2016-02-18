@@ -38,4 +38,4 @@ That's it! Now all the required software is installed. Next, we will connect the
 
 Now everything is connected! To run the application, run `npm start` in the same directory you installed eyerobot.
 
-For steps on calibration and use, proceed to the [User's Guide](https://github.com/zenithlight/eyerobot/wiki/User's-Guide)
+For steps on calibration and use, proceed to the [User's Guide](https://github.com/zenithlight/eyerobot/wiki/User's-Guide).
