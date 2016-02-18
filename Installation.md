@@ -4,7 +4,7 @@ You will need:
 * A [Pupil eye-tracking headset](https://pupil-labs.com/store/)
 * A webcam to view the environment. We used the Logitech Webcam C210, available on [Amazon](http://www.amazon.com/Logitech-960-000617-Webcam-C210/dp/B003LVZO88) for $29.95.
 * A computer with 3 USB ports and capable of running OpenCV software
-* (Optional) An assembled capacitive touch sensor (This may be used to toggle the software on or off if the user cannot use keyboard-mouse interaction. Assembly instructions [here](https://github.com/zenithlight/eyerobot/wiki/Capacitive-sensor-assembly).
+* **Optional:** An assembled touch input device (This may be used to toggle the software on or off if the user cannot use keyboard-and-mouse interaction. Assembly instructions [here](https://github.com/zenithlight/eyerobot/wiki/Capacitive-sensor-assembly).
 
 You should also have access to a room
 * large enough for the sphero to roll around in
