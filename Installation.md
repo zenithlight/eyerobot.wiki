@@ -21,13 +21,16 @@ eyerobot requires a modified version of Pupil Capture which uses a different for
 
 ## Installing eyerobot
 1. Clone the eyerobot repository.
-    git clone https://github.com/zenithlight/eyerobot.git
 
-2. Install required packages
-    cd eyerobot/
-    npm install
+    `git clone https://github.com/zenithlight/eyerobot.git`
 
-That's it! Now all the required software is installed. Next, we will connect the hardware required to run eyerobot.
+2. Install required packages.
+
+    `cd eyerobot/`
+
+     `npm install`
+
+Now all the required software is installed. Next, we will connect the hardware required to run eyerobot.
 
 # Set up environment
 1. Connect the Pupil headset. There will be two USB connectors to plug in, one for the eye camera, and one for the outward-facing camera.
@@ -41,30 +44,48 @@ That's it! Now all the required software is installed. Next, we will connect the
 Now everything is ready! The next step is to tell eyerobot which Sphero to connect to and the screen the user will be looking at. You can do this once, and eyerobot will remember your settings for whenever you open it.
 
 # Configure software
+1. Run the Pupil software. In the directory where you built Pupil, run
 
-1. Launch the application. In the same directory you installed eyerobot, run
-    npm start
+    `cd pupil_src/`
 
-  * Three windows will appear. Two will display the images from the Pupil headset camera, and one will be a screen with a pink background.
+    `cd capture/`
 
-2. Load required plugins
+    `python main.py`
 
-  1. In the world camera window (large window with buttons *C* and *R* on the left side), locate *Load plugins* on the sidebar.
+  * Two windows should appear. One will be large and have a column of buttons on the left-hand side. This is the *world camera* window. The other is small and has no buttons. This is the *eye camera* window.
 
-  2. Load the *Marker Detector* and *Pupil Server* plugins.
+2. Load required plugins.
+
+  1. In the world camera window, locate *Load plugins* on the sidebar.
+
+  2. Load the *Marker Detector* and *Pupil Server* plugins. These will allow Pupil to detect the screen surface and communicate with eyerobot, respectively.
 
     * Two more buttons should appear on the left side, *A* and *T*.
 
-3. Add screen surface
+3. Add screen surface.
 
   1. Place the Pupil headset on your head.
 
-  2. Look at the screen which you affixed markers to. All the markers you used should be visible in the world camera window.
+  2. Look at the screen to which you affixed markers. All the markers you used should be visible in the world camera window.
 
   3. Click the *A* on the left side to add that as a recognized surface.
 
-    * The edges of the screen should be highlighted on the camera view.
+    * The edges of the screen will be highlighted on the camera view.
 
-  4. Set the name of the surface to `screen`. This is so the eyerobot software knows which surface to use for eye-tracking.
+  4. You can rename the surface to whatever you want. This will be used as an identifier when tracking the surface in eyerobot. We used the name `screen`.
 
-For steps on calibration and use, proceed to the [User's Guide](https://github.com/zenithlight/eyerobot/wiki/User's-Guide).
+4. Launch the application. In the same directory you installed eyerobot, run
+
+    `npm start`
+
+  * A window with a pink background will appear.
+
+5. Configure eyerobot.
+
+  1. Click the `Configure` button on the main screen to begin.
+
+  2. There will be a list of buttons, one for each surface detected by Pupil. Click the button that matches the surface you named in step 3.4.
+
+  3. There will be another list of buttons, one for each paired Sphero device. Click the button for the Sphero you want to use.
+
+That's it! Setup and configuration is all done. For steps on calibration and use, proceed to the [User's Guide](https://github.com/zenithlight/eyerobot/wiki/User's-Guide).
