@@ -22,13 +22,16 @@ eyerobot requires a modified version of Pupil Capture which uses a different for
 ## Installing eyerobot
 1. Clone the eyerobot repository.
 
-    `git clone https://github.com/zenithlight/eyerobot.git`
+```
+git clone https://github.com/zenithlight/eyerobot.git
+```
 
 2. Install required packages.
 
-    `cd eyerobot/`
-
-     `npm install`
+```
+cd eyerobot/
+npm install
+```
 
 Now all the required software is installed. Next, we will connect the hardware required to run eyerobot.
 
@@ -46,11 +49,11 @@ Now everything is ready! The next step is to tell eyerobot which Sphero to conne
 # Configure software
 1. Run the Pupil software. In the directory where you built Pupil, run
 
-    `cd pupil_src/`
-
-    `cd capture/`
-
-    `python main.py`
+```    
+cd pupil_src/
+cd capture/
+python main.py
+```
 
   * Two windows should appear. One will be large and have a column of buttons on the left-hand side. This is the *world camera* window. The other is small and has no buttons. This is the *eye camera* window.
 
@@ -76,7 +79,9 @@ Now everything is ready! The next step is to tell eyerobot which Sphero to conne
 
 4. Launch the application. In the same directory you installed eyerobot, run
 
-    `npm start`
+```
+npm start
+```
 
   * A window with a pink background will appear.
 
