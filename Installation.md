@@ -1,6 +1,7 @@
 # Materials
 You will need:
 * A [Sphero](http://www.sphero.com/sphero)
+![Sphero Robot](https://github.com/zenithlight/eyerobot/blob/master/Sphero.jpg)
 * A [Pupil eye-tracking headset](https://pupil-labs.com/store/)
 * A webcam to view the environment. We used the Logitech Webcam C210, available on [Amazon](http://www.amazon.com/Logitech-960-000617-Webcam-C210/dp/B003LVZO88) for $29.95.
 * A computer with 3 USB ports and capable of running OpenCV software
