@@ -1,7 +1,6 @@
 # Materials
 You will need:
 * A [Sphero](http://www.sphero.com/sphero)
-![Sphero Robot](https://github.com/zenithlight/eyerobot/blob/master/Sphero.jpg)
 * A [Pupil eye-tracking headset](https://pupil-labs.com/store/)
 * A webcam to view the environment. We used the Logitech Webcam C210, available on [Amazon](http://www.amazon.com/Logitech-960-000617-Webcam-C210/dp/B003LVZO88) for $29.95.
 * A computer with 3 USB ports and capable of running OpenCV software
@@ -18,7 +17,7 @@ The following steps assume you are running Mac OS X. The steps to getting Pupil 
 Make sure you have [Python 2.7](https://www.python.org/download/releases/2.7/) and [Node.js](https://nodejs.org/en/) installed before continuing with setup.
 
 ## Installing Pupil software
-eyerobot requires a modified version of Pupil Capture which uses a different format to send messages over the network. The code can be found at https://github.com/zenithlight/pupil. After cloning the repository, you can follow the instructions at the [Pupil wiki](https://github.com/pupil-labs/pupil/wiki/Setup#running-pupil-from-source) to build Pupil from source.
+eyerobot uses the Pupil Capture application to interact with the Pupil eye tracker. You can find instructions to download and install Pupil Capture [here](https://github.com/pupil-labs/pupil/wiki/Setup#get-the-pupil-app).
 
 ## Installing eyerobot
 1. Clone the eyerobot repository.
