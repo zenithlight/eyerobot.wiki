@@ -45,12 +45,7 @@ Now all the required software is installed. Next, we will connect the hardware r
 Now everything is ready! The next step is to tell eyerobot which Sphero to connect to and the screen the user will be looking at. You can do this once, and eyerobot will remember your settings for whenever you open it.
 
 # Configure software
-1. Run the Pupil software. In the directory where you built Pupil, run
-  ```    
-  cd pupil_src/
-  cd capture/
-  python main.py
-  ```
+1. Run the Pupil software.
   * Two windows should appear. One will be large and have a column of buttons on the left-hand side. This is the *world camera* window. The other is small and has no buttons. This is the *eye camera* window.
 
 2. Load required plugins.
