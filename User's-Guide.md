@@ -1,15 +1,9 @@
 Now that you have all the software set up and the hardware running, it's time to get started.
 
 # Launching the software
-You will need two terminal windows, one for Pupil, and one for eyerobot.
+You will need to launch Pupil Capture. On Mac OS X, it should be found in your Applications directory.
 
-In the Pupil terminal window, run:
-```
-cd pupil/pupil_src/capture
-python main.py
-```
-
-In the eyerobot terminal window, run:
+To run the eyerobot application, open a terminal window and type:
 ```
 cd eyerobot
 npm start
