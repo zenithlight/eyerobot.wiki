@@ -14,7 +14,7 @@ You should also have access to a room
 The following steps assume you are running Mac OS X. The steps to getting Pupil and Bluetooth set up on Windows or Linux may be different.
 
 ## Dependencies
-Make sure you have [Python 2.7](https://www.python.org/download/releases/2.7/) and [Node.js](https://nodejs.org/en/) installed before continuing with setup.
+Make sure you have [Node.js](https://nodejs.org/en/) installed before continuing with setup.
 
 ## Installing Pupil software
 eyerobot uses the Pupil Capture application to interact with the Pupil eye tracker. You can find instructions to download and install Pupil Capture [here](https://github.com/pupil-labs/pupil/wiki/Setup#get-the-pupil-app).
